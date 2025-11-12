@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\areas\\admin\\views\\admingrafico\\vendassemanal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\areas\\admin\\views\\admingrafico\\vendassemanal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\areas\\admin\\controllers\\admingraficocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\areas\\admin\\controllers\\admingraficocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\areas\\admin\\controllers\\adminrelatoriovendascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\areas\\admin\\controllers\\adminrelatoriovendascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\areas\\admin\\views\\admingrafico\\vendasmensal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\areas\\admin\\views\\admingrafico\\vendasmensal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\areas\\admin\\servicos\\graficovendasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\areas\\admin\\servicos\\graficovendasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\areas\\admin\\views\\admingrafico\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\areas\\admin\\views\\admingrafico\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|c:\\users\\gutnasci\\source\\repos\\snack mania\\snack mania\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC560FF6-243D-4A41-ACF3-A02E24D9A226}|Snack Mania\\Snack Mania.csproj|solutionrelative:snack mania\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Program.cs",
+              "RelativeDocumentMoniker": "Snack Mania\\Program.cs",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Program.cs*",
+              "RelativeToolTip": "Snack Mania\\Program.cs*",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAF0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T14:34:55.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Snack Mania\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Snack Mania\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T19:01:56.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Snack Mania\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Snack Mania\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T12:02:57.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Footer.cshtml",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Views\\Shared\\_Footer.cshtml",
+              "RelativeDocumentMoniker": "Snack Mania\\Views\\Shared\\_Footer.cshtml",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Views\\Shared\\_Footer.cshtml",
+              "RelativeToolTip": "Snack Mania\\Views\\Shared\\_Footer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T11:52:50.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VendasSemanal.cshtml",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\VendasSemanal.cshtml",
+              "RelativeDocumentMoniker": "Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\VendasSemanal.cshtml",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\VendasSemanal.cshtml",
+              "RelativeToolTip": "Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\VendasSemanal.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T19:45:44.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VendasMensal.cshtml",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\VendasMensal.cshtml",
+              "RelativeDocumentMoniker": "Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\VendasMensal.cshtml",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\VendasMensal.cshtml",
+              "RelativeToolTip": "Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\VendasMensal.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T19:10:08.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminRelatorioVendasController.cs",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Controllers\\AdminRelatorioVendasController.cs",
+              "RelativeDocumentMoniker": "Snack Mania\\Areas\\Admin\\Controllers\\AdminRelatorioVendasController.cs",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Controllers\\AdminRelatorioVendasController.cs",
+              "RelativeToolTip": "Snack Mania\\Areas\\Admin\\Controllers\\AdminRelatorioVendasController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:58:46.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminGraficoController.cs",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Controllers\\AdminGraficoController.cs",
+              "RelativeDocumentMoniker": "Snack Mania\\Areas\\Admin\\Controllers\\AdminGraficoController.cs",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Controllers\\AdminGraficoController.cs",
+              "RelativeToolTip": "Snack Mania\\Areas\\Admin\\Controllers\\AdminGraficoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:44:33.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GraficoVendasService.cs",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Servicos\\GraficoVendasService.cs",
+              "RelativeDocumentMoniker": "Snack Mania\\Areas\\Admin\\Servicos\\GraficoVendasService.cs",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Servicos\\GraficoVendasService.cs",
+              "RelativeToolTip": "Snack Mania\\Areas\\Admin\\Servicos\\GraficoVendasService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T19:29:05.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\Index.cshtml",
+              "RelativeDocumentMoniker": "Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\Index.cshtml",
+              "RelativeToolTip": "Snack Mania\\Areas\\Admin\\Views\\AdminGrafico\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T18:45:14.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Snack Mania\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\gutnasci\\source\\repos\\Snack Mania\\Snack Mania\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Snack Mania\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T18:37:10.91Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
